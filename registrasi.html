@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+    <style>
+        #header {
+            float: left;
+            width: 100%;
+            background-color: aqua;
+            height: 100px;
+            text-align: center;
+            color: black;
+            line-height: 100px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        #menu {
+            float: left;
+            width: 100%;
+            background-color: aqua;
+            height: 50px;
+            text-align: center;
+            color: black;
+            line-height: 50px;
+        }
+
+        #menu a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        #l-side {
+            float: left;
+            width: 20%;
+            background-color: green;
+            min-height: 400px;
+            text-align: left;
+            color: black;
+            padding: 10px;
+        }
+
+        #content {
+            float: left;
+            width: 56%;
+            background-color: yellow;
+            min-height: 400px;
+            text-align: center;
+            color: black;
+            padding: 10px;
+        }
+
+        #r-side {
+            float: left;
+            width: 20%;
+            min-height: 400px;
+            background-color: red;
+            text-align: center;
+            color: black;
+            padding: 10px;
+        }
+
+        #footer {
+            float: left;
+            width: 100%;
+            background-color: grey;
+            text-align: center;
+            color: black;
+            margin-top: 10px;
+            line-height: 50px;
+        }
+
+        table {
+            margin: 0 auto;
+            text-align: left;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            padding: 5px 20px;
+            background-color: aqua;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .checkbox-group input {
+            width: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">Header</div>
+    <div id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="index.html">Produk</a>
+        <a href="index.html">Member</a>
+        <a href="index.html">Registrasi</a>
+    </div>
+    <div id="l-side">Populer</div>
+    <div id="content">
+        <h1>Form Registrasi</h1>
+        <form action="submit_registrasi.php" method="post">
+            <table>
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td><input type="text" name="nama" required></td>
+                </tr>
+                <tr>
+                    <td>Tempat & Tanggal Lahir</td>
+                    <td><input type="text" name="ttl" required></td>
+                    <td><input type="date" name="ttl" required></td>
+                </tr>
+                <tr>
+                    <td>Alamat</td>
+                    <td><textarea name="alamat" required></textarea></td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>
+                        <input type="radio" name="jk" value="L" required> Laki-laki
+                        <input type="radio" name="jk" value="P"> Perempuan
+                    </td>
+                </tr>
+                <tr>
+                    <td>Agama</td>
+                    <td>
+                        <select name="agama" required>
+                            <option value="">--Pilih Agama--</option>
+                            <option value="Islam">Islam</option>
+                            <option value="Kristen">Kristen</option>
+                            <option value="Katolik">Katolik</option>
+                            <option value="Hindu">Hindu</option>
+                            <option value="Buddha">Buddha</option>
+                            <option value="Konghucu">Konghucu</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Hobi</td>
+                    <td class="checkbox-group">
+                        <input type="checkbox" name="hobi[]" value="Membaca"> Membaca
+                        <input type="checkbox" name="hobi[]" value="Olahraga"> Olahraga
+                        <input type="checkbox" name="hobi[]" value="Traveling"> Traveling
+                        <input type="checkbox" name="hobi[]" value="Gaming"> Gaming
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <input type="submit" value="Simpan">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    <div id="r-side">Kanan</div>
+    <div id="footer">Footer</div>
+</body>
+
+</html>

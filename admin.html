@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Admin</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        #header {
+            width: 100%;
+            background-color: aqua;
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+        }
+
+        #sidebar {
+            float: left;
+            width: 20%;
+            background-color: lightgreen;
+            min-height: 400px;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        #sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #sidebar li {
+            margin: 10px 0;
+        }
+
+        #sidebar a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        #content {
+            float: left;
+            width: 80%;
+            background-color: lightyellow;
+            min-height: 400px;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #footer {
+            clear: both;
+            width: 100%;
+            background-color: grey;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">Header</div>
+
+    <div id="sidebar">
+        <strong>Menu:</strong>
+        <ul>
+            <li><a href="#">Data User</a></li>
+            <li><a href="#">Kelola Produk</a></li>
+            <li><a href="#">Edit Password</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+    </div>
+
+    <div id="content">
+        <h2>Konten Dinamis</h2>
+        <p>Isi halaman admin akan ditampilkan di sini.</p>
+    </div>
+
+    <div id="footer">Footer</div>
+</body>
+
+</html>
